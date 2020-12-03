@@ -27,7 +27,7 @@ _Your now running the richmedia-temple generator. generator-richmedia-temple._
 
 And follow the instructions, like you see below. You can use the arrow keys and enter key on your keyboard to make choices.
 
-`bash
+`
 Welcome to Richmedia Temple Generator v1.4.1
 -
 Create, change and start developing your richmedia units
